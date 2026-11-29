@@ -1,6 +1,14 @@
 {
-  "revision": "bc175af75e8acdcab444f8dbfe7872e3f37aecc0",
+  "revision": "8200d3e56d51cdd8279c5c4c6477da6684e3913d",
   "files": {
-    "en/journal/living-room-travertine-wall-cladding.html": "7b18c7515aea3057f12492d3f7a087d129e71d2408bab3974a8c382f04ad5aa9"
+    "assets/journal/cratix-timber-junction-stone-detail-600.webp": "7cd7d3e3b3b34a8a209fde9a3816e3cc2a7441834560a487e6e94022d7220b04",
+    "assets/journal/cratix-timber-junction-stone-detail-1200.webp": "ba0a1a351439788665c2acc15d56179d24939ce79229180b7124ab3b88bbc1ce",
+    "journal/ahsap-lamel-traverten-duvar-birlesimi.html": "7a162427b61aac0ce418b16ac6c79639399f1d611d3757805291e67c45568d23",
+    "journal.html": "b8713256a92f3ad3422d1114f5f26c9b1e1fb748b1660b8dc421564f8a5406e6",
+    "en/journal/timber-slat-travertine-wall-junction.html": "9e0a6949d95ce57a7fd5e27345b0c1abbef4d97b6f394a50770f4860d5069cb0",
+    "en/journal.html": "8fada5367e302e4817a76d7afea6683ba6fef657456ce00a0dbfde8f5816b598",
+    "de/journal/holzlamellen-travertin-wanduebergang.html": "b12f38e48cdf993ca87652a4cedc230baa39eb22f934509c157d5fe121e67b46",
+    "de/journal.html": "f91407d30e097e5094f4927602be253234fd2ad6e25959eb0d077b292798c16e",
+    "sitemap.xml": "26be955d8384969926942ddb4b4d5c5e6ac725885f801fdbf453996703c15a9d"
   }
 }
