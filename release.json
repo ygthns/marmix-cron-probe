@@ -1,6 +1,14 @@
 {
-  "revision": "107392dc5555652c5a79139c73c9cc48af3355f9",
+  "revision": "effc52bed1ce3a5f4bb49a55888a3d7c3375a079",
   "files": {
-    "journal/ozel-tasarim-mermer-duvar-kaplama-fiyat-teklifi.html": "ec2344b72c51d7c4410ce1a3a9bbdcfeca7e585083c15b7a35c5f8cd56660730"
+    "assets/journal/mangle-showroom-window-relief-600.webp": "52e2b34f048ecdb02843fbcb881bf8244d4cb341047441a1b43bee6caffdfc20",
+    "assets/journal/mangle-showroom-window-relief-1200.webp": "c9b0c6c5571a5fe0074e866a8fdc0d8137c741501d90794bb134ea02093ea6d7",
+    "journal/showroom-vitrini-dogal-tas-panel-numunesi.html": "d49a766093da3c1563cdf7a8a222b468a3c18dcf3389b2ef7ccf336d1baf41ee",
+    "journal.html": "ec54be8363e591a7e00d42af1bad8d6385f85fb470edf75ce2594f52331d1a64",
+    "en/journal/showroom-window-natural-stone-panel-samples.html": "d1c2b2ba41138a1974e9e7a7cda512e0ffb0d5dd583ecb9818cd5a911ee0d76d",
+    "en/journal.html": "8e912a3c16b40a173e80fc2c1fb29880ad2241331d893dd187a7ab48e76b4d63",
+    "de/journal/showroom-schaufenster-natursteinpaneele-muster.html": "7198ad3dc9363ce6a1ebbbc34bd5279ed8e2fd0b51288523934425207b105832",
+    "de/journal.html": "c8f7ca8b3c0e14f913961fd79f60553d4a72d24fa9d2d1ea830c1971fd982fa8",
+    "sitemap.xml": "85079256493c4db27670b7edbab6c15d3ee773b436c5e300e6a05d7c156b417f"
   }
 }
