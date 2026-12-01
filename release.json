@@ -1,17 +1,14 @@
 {
-  "revision": "e61a5a3cfa04f3f90f4f08605d4322b05ca76724",
+  "revision": "f252a5f7bcb23d6af700d908696646326a5afdae",
   "files": {
-    "assets/journal/anora-kilim-travertine-bedroom-visualisation.jpg": "86e1dbe438c8c96c4689a11d3520774e3f41c8415a465ae26454b822249c6ca4",
-    "assets/journal/anora-kilim-travertine-bedroom-visualisation-600.webp": "cabd96819404911649e06b871bb4981a8ce97059516fb864504a496a009fa869",
-    "assets/journal/anora-kilim-travertine-motif-layout.webp": "f5300fed4bdd30b40d2f845323666dfff482cb4c9d6110a7c014ed8378949a4d",
-    "assets/journal/anora-kilim-travertine-relief.webp": "e75d8759d88a0b5a5b1820e6b1fe73031c54f8592dff72802edf0cc1bc5470a0",
-    "assets/journal/anora-kilim-travertine-cnc-detail.webp": "2b7fac2c69e11b1894c541e40c938c0df06171b9ccb8be8da811c6aac5a8c8d9",
-    "journal/anora-anadolu-kilimlerinden-travertene.html": "f9e96f435e3fcd0a08a2ab8cecb423f5839850caba59af6b5966cbac17f8ae34",
-    "journal.html": "2e39702a2a9ea78c078a6f08ec1b11582068aca13f2ad019801a673d289ed1e7",
-    "en/journal/anora-anatolian-kilims-in-travertine.html": "b042a92c69649947ba28309b3560d50c911987170a765c0442287f4241224b27",
-    "en/journal.html": "9625a8dea1aac437b38bfe02bb2c3c20b99423e08e759fe3fedaecc444db73d9",
-    "de/journal/anora-anatolische-kelimmotive-in-travertin.html": "6a17c71cf8242dc925d4520eaafa5565ba51faa3bd357ffbb13859b32915dad1",
-    "de/journal.html": "451cadd986e438eb0ad0ed7e260fa480e425b06a0905bf1795bc8707df2ffc7c",
-    "sitemap.xml": "9f90dcf954526642dfccb7d5969da4f763fbb73908ed044c4ed8ffea250ba055"
+    "assets/journal/uk-natural-stone-delivery-cartons-600.webp": "23e39e858985119a602aab3ff526da3d47258187b564f26a88a07769f509d062",
+    "assets/journal/uk-natural-stone-delivery-cartons-1200.webp": "ea0f81579715d49803b6606f8541cfff7b8c594c2eb165d7f9adc67f383d7528",
+    "journal/birlesik-krallik-dogal-tas-teslim-noktasi.html": "70a0daf6333c901f7422b64c283beb60971a8e3bb858af2d00f023f455bc96b7",
+    "journal.html": "72be92f4a94c6fc2affcce52f86d56e4b5452a10988883d9ecbee44dc4730ddd",
+    "en/journal/uk-natural-stone-named-delivery-point.html": "a8bc83fe3f8a661598fadf3252d59bcb9049ca38572afe55a4b0dd6e62826d51",
+    "en/journal.html": "9c39dea7b8a606ee3a49321959b75fd6050cc6d957dc31251f66ee71fe1d79d7",
+    "de/journal/grossbritannien-naturstein-lieferort.html": "e0ea84cecdb4c944fabb1bd8eb67f3d88beedaebe7f5450419f1d976c23fcca2",
+    "de/journal.html": "1378e01c02dfc4dd2c116a64b51555a9f8c4a9b10b9bab6a23e81d3e47c96f33",
+    "sitemap.xml": "ec71e05484db141f3feb67515c515f0318ff038c4d36568fcddb48d34f7e3274"
   }
 }
