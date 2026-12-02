@@ -1,14 +1,14 @@
 {
-  "revision": "f252a5f7bcb23d6af700d908696646326a5afdae",
+  "revision": "f6b64b1d763ab5c8aa596635b1adf363d808fc5e",
   "files": {
-    "assets/journal/uk-natural-stone-delivery-cartons-600.webp": "23e39e858985119a602aab3ff526da3d47258187b564f26a88a07769f509d062",
-    "assets/journal/uk-natural-stone-delivery-cartons-1200.webp": "ea0f81579715d49803b6606f8541cfff7b8c594c2eb165d7f9adc67f383d7528",
-    "journal/birlesik-krallik-dogal-tas-teslim-noktasi.html": "70a0daf6333c901f7422b64c283beb60971a8e3bb858af2d00f023f455bc96b7",
-    "journal.html": "72be92f4a94c6fc2affcce52f86d56e4b5452a10988883d9ecbee44dc4730ddd",
-    "en/journal/uk-natural-stone-named-delivery-point.html": "a8bc83fe3f8a661598fadf3252d59bcb9049ca38572afe55a4b0dd6e62826d51",
-    "en/journal.html": "9c39dea7b8a606ee3a49321959b75fd6050cc6d957dc31251f66ee71fe1d79d7",
-    "de/journal/grossbritannien-naturstein-lieferort.html": "e0ea84cecdb4c944fabb1bd8eb67f3d88beedaebe7f5450419f1d976c23fcca2",
-    "de/journal.html": "1378e01c02dfc4dd2c116a64b51555a9f8c4a9b10b9bab6a23e81d3e47c96f33",
-    "sitemap.xml": "ec71e05484db141f3feb67515c515f0318ff038c4d36568fcddb48d34f7e3274"
+    "assets/journal/sesmari-restaurant-entrance-detail-600.webp": "50404efe8040ee5709a63454803f766427b9cbe74478dd5beffcda5ad7955689",
+    "assets/journal/sesmari-restaurant-entrance-detail-1200.webp": "fe9e026a80d68e10db41819f3e87fe7473ce75f628a7a4b90051a2afac2f240d",
+    "journal/restoran-girisi-dogal-tas-duvar-numunesi.html": "5db77ed6213a5a66769cc46d3fd037c562e2dd949224d5646a6ded18d5513d82",
+    "journal.html": "a5071e15894fe7d6b7903f6944e63ca91715f7eb5390dd534f34bbb9469e904b",
+    "en/journal/restaurant-entrance-natural-stone-samples.html": "ec233dabacb586a4e8c53144980ede49ad4a1246bc18d83b8453f85a96a86a81",
+    "en/journal.html": "a0b1fc31523f7ff2251354c55ac2597adcfac630c963b5181f34aa31243c79a1",
+    "de/journal/restaurant-eingang-natursteinmuster.html": "ebf6d3b1b07b98536e105574e03db1780e21447d73bcd19fbafa5a2485b44197",
+    "de/journal.html": "4a38396b81cb7d71abba39818008399b84f32ee1b0742b6f0fcc7506ef345a40",
+    "sitemap.xml": "8d440df59343e3c086a17dc55f1956d0a2dc0bdc83e1c0676d00606a38d1823f"
   }
 }
