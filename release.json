@@ -1,14 +1,14 @@
 {
-  "revision": "f6b64b1d763ab5c8aa596635b1adf363d808fc5e",
+  "revision": "483e76c3c0e2bc16a3a88e742f95da473aacfdaa",
   "files": {
-    "assets/journal/sesmari-restaurant-entrance-detail-600.webp": "50404efe8040ee5709a63454803f766427b9cbe74478dd5beffcda5ad7955689",
-    "assets/journal/sesmari-restaurant-entrance-detail-1200.webp": "fe9e026a80d68e10db41819f3e87fe7473ce75f628a7a4b90051a2afac2f240d",
-    "journal/restoran-girisi-dogal-tas-duvar-numunesi.html": "5db77ed6213a5a66769cc46d3fd037c562e2dd949224d5646a6ded18d5513d82",
-    "journal.html": "a5071e15894fe7d6b7903f6944e63ca91715f7eb5390dd534f34bbb9469e904b",
-    "en/journal/restaurant-entrance-natural-stone-samples.html": "ec233dabacb586a4e8c53144980ede49ad4a1246bc18d83b8453f85a96a86a81",
-    "en/journal.html": "a0b1fc31523f7ff2251354c55ac2597adcfac630c963b5181f34aa31243c79a1",
-    "de/journal/restaurant-eingang-natursteinmuster.html": "ebf6d3b1b07b98536e105574e03db1780e21447d73bcd19fbafa5a2485b44197",
-    "de/journal.html": "4a38396b81cb7d71abba39818008399b84f32ee1b0742b6f0fcc7506ef345a40",
-    "sitemap.xml": "8d440df59343e3c086a17dc55f1956d0a2dc0bdc83e1c0676d00606a38d1823f"
+    "assets/journal/ligo-reception-panel-layout-detail-600.webp": "6a7073bf43bd02a9721056f91af2099c791bbb5f5aae67b87c8f58243e0b356f",
+    "assets/journal/ligo-reception-panel-layout-detail-1200.webp": "3f3f4ca017d459fb1ba608d0a4da08e12ba237836cdf942220c4d720ae85690f",
+    "journal/ofis-resepsiyonu-geometrik-tas-panel-kapi-kenari.html": "e99c615a77fdd466b603884e25f05c309bd0faf030ae276cc5e16d409f4bc6a1",
+    "journal.html": "235c7494746b7a43c44acce81aa5c70a09783f97190f97dd935bbb4a3ead84fc",
+    "en/journal/office-reception-geometric-stone-panel-door-edge.html": "56453c14d49ae18b447cc15240ef8f32d8bc3c71aa5a7e936bfb26023bd28816",
+    "en/journal.html": "01e8d16364bb9308dad67f733e84ad95f8b270dceb8b97b899704746a86f396d",
+    "de/journal/empfang-geometrische-natursteinpaneele-tuerrand.html": "a4179fdec514c4eb5f70c9b8e3558b6dce6b693ca79c9d63ddf32babd2478a98",
+    "de/journal.html": "11954798b85222886259fbbd19fc9ae47dd94174712bbd6a9f124539da1d7b6b",
+    "sitemap.xml": "0f9e4b65d9b474030eab9628a83494e7428deadbd73e638c636892ad262ef87c"
   }
 }
