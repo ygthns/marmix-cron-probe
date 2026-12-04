@@ -1,14 +1,14 @@
 {
-  "revision": "483e76c3c0e2bc16a3a88e742f95da473aacfdaa",
+  "revision": "cbb53136f7c5841e76cbbc9517505683e8f695fc",
   "files": {
-    "assets/journal/ligo-reception-panel-layout-detail-600.webp": "6a7073bf43bd02a9721056f91af2099c791bbb5f5aae67b87c8f58243e0b356f",
-    "assets/journal/ligo-reception-panel-layout-detail-1200.webp": "3f3f4ca017d459fb1ba608d0a4da08e12ba237836cdf942220c4d720ae85690f",
-    "journal/ofis-resepsiyonu-geometrik-tas-panel-kapi-kenari.html": "e99c615a77fdd466b603884e25f05c309bd0faf030ae276cc5e16d409f4bc6a1",
-    "journal.html": "235c7494746b7a43c44acce81aa5c70a09783f97190f97dd935bbb4a3ead84fc",
-    "en/journal/office-reception-geometric-stone-panel-door-edge.html": "56453c14d49ae18b447cc15240ef8f32d8bc3c71aa5a7e936bfb26023bd28816",
-    "en/journal.html": "01e8d16364bb9308dad67f733e84ad95f8b270dceb8b97b899704746a86f396d",
-    "de/journal/empfang-geometrische-natursteinpaneele-tuerrand.html": "a4179fdec514c4eb5f70c9b8e3558b6dce6b693ca79c9d63ddf32babd2478a98",
-    "de/journal.html": "11954798b85222886259fbbd19fc9ae47dd94174712bbd6a9f124539da1d7b6b",
-    "sitemap.xml": "0f9e4b65d9b474030eab9628a83494e7428deadbd73e638c636892ad262ef87c"
+    "assets/journal/stone-vietnam-2026-stone-relief-workshop-600.webp": "9c2b83e4bd68076f9cdc09a6ce3635a8095937d05882643cf072a3aaaccc1fc1",
+    "assets/journal/stone-vietnam-2026-stone-relief-workshop-1200.webp": "4fc045fbef8907bb1d4dbfcdb22ec88da1ae495a6fc5f6b33117b47fab99b2f5",
+    "journal/stone-vietnam-2026-cnc-dogal-tas-panel.html": "9c7c36ce9597f14f51189c23c637965184f430630d9ceee9d92574e92a80fa12",
+    "journal.html": "bfacd1176293564a8cb4ee57588c85b74545b8d5563de9db16efca6b6604f7b1",
+    "en/journal/stone-vietnam-2026-cnc-natural-stone-panels.html": "e90548034334e0b1159d03454cd01e4527d71eb2bb86ccefc1d6df20065c9772",
+    "en/journal.html": "dcab4bffa48cc54718bbd4ac26628391e22dbf56e4eb4900ab4ca516e7b7c425",
+    "de/journal/stone-vietnam-2026-cnc-natursteinpaneele.html": "e4b3f9fca4cc8c56ca91f0531225ecab64fbd510e8057fbd8be50a8a01b0811a",
+    "de/journal.html": "9507d10d92ab17aa536ce0b858f47523510c8fe70134d3f5e2f7b6a664c53fe1",
+    "sitemap.xml": "348ac86c8f27d2e007ce65537fdb4d68c387ca5151d0e9f6cd3d4979a8b046fc"
   }
 }
