@@ -1,14 +1,14 @@
 {
-  "revision": "cbb53136f7c5841e76cbbc9517505683e8f695fc",
+  "revision": "d4c356b678ba8bd717c2a3107c0751ed330c195c",
   "files": {
-    "assets/journal/stone-vietnam-2026-stone-relief-workshop-600.webp": "9c2b83e4bd68076f9cdc09a6ce3635a8095937d05882643cf072a3aaaccc1fc1",
-    "assets/journal/stone-vietnam-2026-stone-relief-workshop-1200.webp": "4fc045fbef8907bb1d4dbfcdb22ec88da1ae495a6fc5f6b33117b47fab99b2f5",
-    "journal/stone-vietnam-2026-cnc-dogal-tas-panel.html": "9c7c36ce9597f14f51189c23c637965184f430630d9ceee9d92574e92a80fa12",
-    "journal.html": "bfacd1176293564a8cb4ee57588c85b74545b8d5563de9db16efca6b6604f7b1",
-    "en/journal/stone-vietnam-2026-cnc-natural-stone-panels.html": "e90548034334e0b1159d03454cd01e4527d71eb2bb86ccefc1d6df20065c9772",
-    "en/journal.html": "dcab4bffa48cc54718bbd4ac26628391e22dbf56e4eb4900ab4ca516e7b7c425",
-    "de/journal/stone-vietnam-2026-cnc-natursteinpaneele.html": "e4b3f9fca4cc8c56ca91f0531225ecab64fbd510e8057fbd8be50a8a01b0811a",
-    "de/journal.html": "9507d10d92ab17aa536ce0b858f47523510c8fe70134d3f5e2f7b6a664c53fe1",
-    "sitemap.xml": "348ac86c8f27d2e007ce65537fdb4d68c387ca5151d0e9f6cd3d4979a8b046fc"
+    "assets/journal/origo-marble-dining-table-pairing-600.webp": "030d0832b7fdf18b2607766b2e319d6b13331db8545db552d752036e73c556c7",
+    "assets/journal/origo-marble-dining-table-pairing-1200.webp": "d101c8bc8cf771f61cf101eb958873be96325727a376ee687bc12f8b76210e8c",
+    "journal/mermer-masa-origo-duvar-paneli-uyumu.html": "25237d90f68b67db492f243953c4eae27bf70934291eff6364c84254a47da4d8",
+    "journal.html": "934db52b85aab1cd2b09503e56ae515e782b63b2da18a4d42b6a714772e18987",
+    "en/journal/marble-dining-table-origo-wall-panels.html": "9127b5f225605110a991d21c97c786e2a6d8723c9a5e0faf853703fbcd8e1352",
+    "en/journal.html": "27ed184e98bc8594f28242d3b5aaaa2cf8d04d5ca6ca17791338c177054e2180",
+    "de/journal/marmor-esstisch-origo-wandpaneele.html": "d5867a2bc816f0139f75a166ed74613a36632b8b65afb4a68f1f06fde2b67888",
+    "de/journal.html": "44bd9969acf4ab6a17f9f06d3fa519f8a86f4eab2034e1246a5b7c8fd965a459",
+    "sitemap.xml": "771d4ce86a5665c2671c951eae28fc40fee3750ded1f4cd723e12596eabade41"
   }
 }
