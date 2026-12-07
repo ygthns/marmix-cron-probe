@@ -1,17 +1,14 @@
 {
-  "revision": "9ce67f490d5963bbe4ec127af310cf838a377d0e",
+  "revision": "508130c3903ac53dcc16f9e3fe51db0cbb7ffe52",
   "files": {
-    "assets/journal/sonic-rosso-levanto-bathroom-visualisation.jpg": "c5bc6e9c46dd333e5a8f286759b54b5a5fec9a870bd82eec2df10acdc863e619",
-    "assets/journal/sonic-rosso-levanto-bathroom-visualisation-600.webp": "c5e0941b1fa4f6acbb17f64ddf36458e391d63cdabc19c0f32bb6b6ae3db841b",
-    "assets/journal/sonic-rosso-levanto-cnc-relief.webp": "2173e7385940e0a0ff60bdb636ed93bc32d910004674f1209bf43a7191db21e5",
-    "assets/journal/sonic-rosso-levanto-module-layout.webp": "61771960f35c99b7c5d3367d26493e1f28171b1f784078fafedbe17dd59fe795",
-    "assets/journal/sonic-rosso-levanto-white-veins-detail.webp": "43ee22cbd7ba073c0974e4584efadf39822b907c7a95675089882900e6b19a06",
-    "journal/sonic-rosso-levanto-mermer-duvar-kaplama.html": "e63e02053fc8cc81a67f85c958f6d9e9ed33bd332d2ef4f2f88675d4a20272c2",
-    "journal.html": "3053421b4ea4d1c441b769f8b24308ca1e28e8bda46610d03e48d4a40a5d4a60",
-    "en/journal/sonic-rosso-levanto-marble-wall-cladding.html": "cd553be57b10f1beb1f32139501b4e17ad99361b9789fa77667b5acb0e25c9ed",
-    "en/journal.html": "de05cb83aa8012895b3ceb3725caace7c9321cbdd754a1e4f5dc5c3678cacba6",
-    "de/journal/sonic-rosso-levanto-marmor-wandverkleidung.html": "ad182954e07d0716d7203b92fb496b812c890b4219b4ad3d3be1b25c3539d58e",
-    "de/journal.html": "451a1ed4c2481940172fac191c19b02ceeefbc22b7060365b6d01bba9aa4d1b4",
-    "sitemap.xml": "6c067efe0affd8b6cca6e6730fd307c5d36fb64f9a16db9a356cdecb2aaa75a3"
+    "assets/journal/showroom-natural-stone-hand-finish-detail-600.webp": "7a8e0ef00a042eba514594cfd980e37b30ecb737e876cf43d3459437282f94de",
+    "assets/journal/showroom-natural-stone-hand-finish-detail-1200.webp": "717758d1e9b25f6149c9c1c0672b840ea1f75aa1811070d7a67990d7c494a747",
+    "journal/showroom-dogal-tas-el-isciligi-numune-onayi.html": "1cb08e32b4119f9a08c0e73428d76615793f8617cf4d163fafb0da0b954966e6",
+    "journal.html": "6acadbddcd076836d5e9293b51ac7cc5a1f859db977f5d56af27f510c00adc96",
+    "en/journal/showroom-natural-stone-handcrafted-panel-sample-approval.html": "c5f6f903b4bcdab9ead4a47bc9ac8dd9c21dd32587e81e51ee295bce7816bf22",
+    "en/journal.html": "daf7cc96fe901ac6e3dd83bbefe75ced3cdd21aff884c582ce83dc17667df808",
+    "de/journal/showroom-naturstein-wandpaneele-handarbeit-musterfreigabe.html": "cf09293cf939e8f82e7f95d9db0396123b0c096fcedef22f103149aa8a47a374",
+    "de/journal.html": "d261b632cb6e179df1dcf641dd30815aa04caf4d10ae9db9c0994cbcce34b048",
+    "sitemap.xml": "34ef2c903f82bd6d71a4484ee918f12af7a3db11042ee8f71786ce15b4e6ef67"
   }
 }
