@@ -1,14 +1,12 @@
 {
-  "revision": "74b0bcc97d477c2657c545741521f0a6e8aa6ec4",
+  "revision": "72bc4679059704cc51fbbb5a3c3d1028a7583c47",
   "files": {
-    "assets/journal/lumera-hotel-room-coloured-glass-detail-600.webp": "18ced02c4378415b77677fd9aff6396bf1bcdcea96fcffadd0223bc43e2ed5b2",
-    "assets/journal/lumera-hotel-room-coloured-glass-detail-1200.webp": "f5fb9e5b897264aad9270f73b4b8ec6901d6b3bc0afc6f4f59847a45375e66cc",
-    "journal/otel-odasi-lumera-dogal-tas-duvar-gunduz-aksam.html": "314a1b21e0936f78e4e5b8371688f09ebd550a7c602f068bc1f43952328608c0",
-    "journal.html": "1ad08776bb7cc4c1242dc3eb109355e7ebfd48c034e6ca87ebc5ddb401e22957",
-    "en/journal/hotel-room-lumera-natural-stone-wall-daylight-evening-light.html": "cb9322ed45c4762075382a161e0f15292c2889511a8b1fbf5b1156eb26f4a8a4",
-    "en/journal.html": "2a61304d14a3cc28de56432d2083584dd5fe8c78d74b25fd77c7c018486ceab5",
-    "de/journal/hotelzimmer-lumera-natursteinwand-tages-und-abendlicht.html": "1c2e32d7e48a41b4fb0ce23149427bfd0177b31426775950e7dde9b686ecf7a9",
-    "de/journal.html": "671d5d10f8d339cab9566eb7705eec4d31747ccbca4c3925953220745ac7ff1d",
-    "sitemap.xml": "b48f5d50a51b9b041bfa96189698959be484d115cbf308bdf29eed680399ae87"
+    "de/journal.html": "da13f506caec185b78deafc52788a37edeca792d76e5083ead763c0b8c07c93b",
+    "de/journal/lumera-ratgeber-ein-muster-zwei-lichtsituationen.html": "aa24ad95ed39047a71f8b31df916696fad7083a32ba12584d1ee4e063ce75dfa",
+    "en/journal.html": "33adb6fe7988e2dd911bc39db8235b78a13329250ed34b14bb550577b6393570",
+    "en/journal/lumera-guide-comparing-one-sample.html": "ac8aba2cac3dc11f354ddac39547d2177db7fbf295719cf16adcd7ade117aa96",
+    "journal.html": "f57f5bbe23e1fa7fb5463cc4e56029b27f3af32980640267eb99dad50f9814a7",
+    "journal/lumera-rehberi-numune-karsilastirma.html": "1f1439ef95499766cc4e9c08861a695bccb144da3c5dded4f4968a8c1e19b743",
+    "sitemap.xml": "a7219142c9741e8fc9c4f897a4088bb57990ea0ee4ec318b2b307dd8de9e8fd5"
   }
 }
