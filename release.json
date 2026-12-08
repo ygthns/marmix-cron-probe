@@ -1,14 +1,14 @@
 {
-  "revision": "508130c3903ac53dcc16f9e3fe51db0cbb7ffe52",
+  "revision": "74b0bcc97d477c2657c545741521f0a6e8aa6ec4",
   "files": {
-    "assets/journal/showroom-natural-stone-hand-finish-detail-600.webp": "7a8e0ef00a042eba514594cfd980e37b30ecb737e876cf43d3459437282f94de",
-    "assets/journal/showroom-natural-stone-hand-finish-detail-1200.webp": "717758d1e9b25f6149c9c1c0672b840ea1f75aa1811070d7a67990d7c494a747",
-    "journal/showroom-dogal-tas-el-isciligi-numune-onayi.html": "1cb08e32b4119f9a08c0e73428d76615793f8617cf4d163fafb0da0b954966e6",
-    "journal.html": "6acadbddcd076836d5e9293b51ac7cc5a1f859db977f5d56af27f510c00adc96",
-    "en/journal/showroom-natural-stone-handcrafted-panel-sample-approval.html": "c5f6f903b4bcdab9ead4a47bc9ac8dd9c21dd32587e81e51ee295bce7816bf22",
-    "en/journal.html": "daf7cc96fe901ac6e3dd83bbefe75ced3cdd21aff884c582ce83dc17667df808",
-    "de/journal/showroom-naturstein-wandpaneele-handarbeit-musterfreigabe.html": "cf09293cf939e8f82e7f95d9db0396123b0c096fcedef22f103149aa8a47a374",
-    "de/journal.html": "d261b632cb6e179df1dcf641dd30815aa04caf4d10ae9db9c0994cbcce34b048",
-    "sitemap.xml": "34ef2c903f82bd6d71a4484ee918f12af7a3db11042ee8f71786ce15b4e6ef67"
+    "assets/journal/lumera-hotel-room-coloured-glass-detail-600.webp": "18ced02c4378415b77677fd9aff6396bf1bcdcea96fcffadd0223bc43e2ed5b2",
+    "assets/journal/lumera-hotel-room-coloured-glass-detail-1200.webp": "f5fb9e5b897264aad9270f73b4b8ec6901d6b3bc0afc6f4f59847a45375e66cc",
+    "journal/otel-odasi-lumera-dogal-tas-duvar-gunduz-aksam.html": "314a1b21e0936f78e4e5b8371688f09ebd550a7c602f068bc1f43952328608c0",
+    "journal.html": "1ad08776bb7cc4c1242dc3eb109355e7ebfd48c034e6ca87ebc5ddb401e22957",
+    "en/journal/hotel-room-lumera-natural-stone-wall-daylight-evening-light.html": "cb9322ed45c4762075382a161e0f15292c2889511a8b1fbf5b1156eb26f4a8a4",
+    "en/journal.html": "2a61304d14a3cc28de56432d2083584dd5fe8c78d74b25fd77c7c018486ceab5",
+    "de/journal/hotelzimmer-lumera-natursteinwand-tages-und-abendlicht.html": "1c2e32d7e48a41b4fb0ce23149427bfd0177b31426775950e7dde9b686ecf7a9",
+    "de/journal.html": "671d5d10f8d339cab9566eb7705eec4d31747ccbca4c3925953220745ac7ff1d",
+    "sitemap.xml": "b48f5d50a51b9b041bfa96189698959be484d115cbf308bdf29eed680399ae87"
   }
 }
