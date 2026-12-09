@@ -1,8 +1,14 @@
 {
-  "revision": "15290a7533af24e7834f568bf12f787eb964029c",
+  "revision": "ca4121b213119b04a6049ea8707526901ceaa4e1",
   "files": {
-    "journal/lumera-rehberi-numune-karsilastirma.html": "6ce6a934e2898b3f24ae196c6d51c79403eba28813aa36b3c7995b0a8cfea34d",
-    "en/journal/lumera-guide-comparing-one-sample.html": "5cc1d2c15107bc882d4499ae22bcba6e3a8769e02d577f6276d3b8f810bfc404",
-    "de/journal/lumera-ratgeber-ein-muster-zwei-lichtsituationen.html": "e03a228457b094dd4357094ae92332a570edbef9ef0fbe0268b57f3e768ae2b5"
+    "assets/journal/xiamen-stone-fair-cratix-travertine-relief-600.webp": "91964a75a530aafde47d18087d663e288c8e39d4fce731df2baa6f09fa9e3074",
+    "assets/journal/xiamen-stone-fair-cratix-travertine-relief-1200.webp": "dbebee166506a6381ea4daa28a28fe78e64810851e9c44ad2f3bf56a1c536d5b",
+    "journal/xiamen-stone-fair-2027-cnc-tas-panel-numune.html": "5429d6974f4473bc3d1a6dcf3095e5973b8c3afab7d28767f02c9e1ebbe6bcd7",
+    "journal.html": "4e9fabe37028662d93acd5958db1794144ff3305c8e39fb1b0d246e3cc10f9c8",
+    "en/journal/xiamen-stone-fair-2027-cnc-stone-panel-samples.html": "2cac80183d2740cd8e6aeb18d22f7d08920a6ad34873dd4ae627560d7331d7ff",
+    "en/journal.html": "25f159383a7385f470959e7bc240fe78f3af0dae6c7bf40f736ca92732b9a1ff",
+    "de/journal/xiamen-stone-fair-2027-cnc-natursteinpaneele-muster.html": "8f61a940e7b77b2ffe1f051a1509b688183f5a6bb4ebbce3b792971598cc81fb",
+    "de/journal.html": "a1cd8997c5093fc55197800aede91ab450e13a71adeb52a24ef7f6cf90e8b49b",
+    "sitemap.xml": "687ccc9bf8ca79433a9ea4751f9caaae7ba922142b0e1fb4bfd5db21c5bca648"
   }
 }
