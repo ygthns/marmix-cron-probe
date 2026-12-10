@@ -1,14 +1,9 @@
 {
-  "revision": "ca4121b213119b04a6049ea8707526901ceaa4e1",
+  "revision": "5a65e0936609c8fc0431aeb7bb511825b3dd08a9",
   "files": {
-    "assets/journal/xiamen-stone-fair-cratix-travertine-relief-600.webp": "91964a75a530aafde47d18087d663e288c8e39d4fce731df2baa6f09fa9e3074",
-    "assets/journal/xiamen-stone-fair-cratix-travertine-relief-1200.webp": "dbebee166506a6381ea4daa28a28fe78e64810851e9c44ad2f3bf56a1c536d5b",
-    "journal/xiamen-stone-fair-2027-cnc-tas-panel-numune.html": "5429d6974f4473bc3d1a6dcf3095e5973b8c3afab7d28767f02c9e1ebbe6bcd7",
-    "journal.html": "4e9fabe37028662d93acd5958db1794144ff3305c8e39fb1b0d246e3cc10f9c8",
-    "en/journal/xiamen-stone-fair-2027-cnc-stone-panel-samples.html": "2cac80183d2740cd8e6aeb18d22f7d08920a6ad34873dd4ae627560d7331d7ff",
-    "en/journal.html": "25f159383a7385f470959e7bc240fe78f3af0dae6c7bf40f736ca92732b9a1ff",
-    "de/journal/xiamen-stone-fair-2027-cnc-natursteinpaneele-muster.html": "8f61a940e7b77b2ffe1f051a1509b688183f5a6bb4ebbce3b792971598cc81fb",
-    "de/journal.html": "a1cd8997c5093fc55197800aede91ab450e13a71adeb52a24ef7f6cf90e8b49b",
-    "sitemap.xml": "687ccc9bf8ca79433a9ea4751f9caaae7ba922142b0e1fb4bfd5db21c5bca648"
+    "journal/bazalt-beyaz-mermer-duvar-kaplama-mangle.html": "7f8aa5b304b8f7aa9a224e710e76826d017d50628acc35dc80ee3ade1452461e",
+    "en/journal/basalt-white-marble-wall-cladding-mangle.html": "ab9b5977f6a725721977a7c401a7e8bfcb1cf9152a674bbdab0fe1209d45a48f",
+    "de/journal/mangle-weisser-marmor-oder-dunkler-basalt.html": "48f084acffad51d3474b137c92aad8bb2f28018be4be899b8e494efb1a44eabc",
+    "sitemap.xml": "7989ad007178897ee8cd860f498b3582adb9a88d68650674b8359e27890935ba"
   }
 }
