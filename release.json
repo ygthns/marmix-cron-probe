@@ -1,9 +1,10 @@
 {
-  "revision": "5802979a9a0a0010816d50e80a81b645c0257313",
+  "revision": "8a39a0d16c85dd975d0d32c81d9bea5e070582a1",
   "files": {
-    "en/journal/burgundy-marble-feature-wall-sonic-visne.html": "93ac48bd7d07958384c20a88cd109d13cddf5211bf0e7713d2a1108083e6f266",
-    "journal/visne-mermer-duvar-kaplama-renk-uyumu.html": "d86994fe7c410cb793690aef66b67a61f74863f223ff301e3fd400dbd5fc40c7",
-    "de/journal/weinrote-marmor-akzentwand-sonic-visne.html": "2f3ad0e0690a544c54d984d0cb33f1c83f9170e81d02384ad03abf842c6457e7",
-    "sitemap.xml": "c54550150dbfe427ffe2155cda3690ac07eb799b44092da3d2470490f0238c90"
+    "en/journal/bespoke-marble-wall-cladding-quotation.html": "d84142d828196e3c1ab0e40a48de0ee9dfca6995c80d9e6b4f7c9703a057f723",
+    "journal/ozel-tasarim-mermer-duvar-kaplama-fiyat-teklifi.html": "24304794d1035d9367e2a1bcc7cc3d18daa0ff1f160f5044be7e8b9a830fbb04",
+    "de/journal/marmor-wandverkleidung-nach-mass-angebot.html": "5beaad21d4b1fe4fc858c5ccbd2ffe3f21b5f80328302d7343f5d43d0cf1af2e",
+    "journal/evde-tek-duvar-icin-dogal-tas.html": "56ab473c82aa0a65a47c8805f5e53267efdd454a0681693e88ee9d1b6c573201",
+    "journal/limra-duvar-kaplama-motifli-tas.html": "03cf5dc32c54ae72c7d550bc5ad34d30e20c5ffe23b82e4ff9f8922c1804e710"
   }
 }
