@@ -1,14 +1,14 @@
 {
-  "revision": "1ee89aa64831c3f0f0059f7faa5d1c3cb155f061",
+  "revision": "d547a27ddc57507f2be1fa4b4f4ac0b2aa73e57b",
   "files": {
-    "de/journal/grossbritannien-naturstein-lieferort.html": "7c27c0b342e1fae1a00eb450e13ad25534d4844db4a798522d2a521a51f98989",
-    "de/journal/marmix-erste-natursteinlieferung-grossbritannien.html": "934c3cbc263d1ce4f8c0b88fc7b63d1356e0f795edd08d383fe0337f137f5cfc",
-    "de/journal.html": "8bfefeb759565b04ea119a2c170035753d0c8d12eb314f19a84a797a8da49324",
-    "en/journal/marmix-first-uk-natural-stone-shipment.html": "fdeebc9da0c7d4456e9c287c2e3f63189b437d5ae0ba35bb7d66486896156c50",
-    "en/journal/uk-natural-stone-named-delivery-point.html": "247c73eaa90cf7c2abb2df968fce9d1e5166e6eac82bc58f4d4ff529725a6956",
-    "en/journal.html": "cddb9fdaa2622eb1346eb8b76c6f7ddd7d3a1e0c36b442027e1942f3df54ea23",
-    "journal/birlesik-krallik-dogal-tas-teslim-noktasi.html": "c7a154258113f0e0175c0180812ed161e369c28c9143e09e0dbb4421c065e3c6",
-    "journal/marmix-birlesik-krallik-ilk-dogal-tas-sevkiyati.html": "13023012656f82d22d83347238d620f735df3a2576360305db9c9f92854eeb47",
-    "journal.html": "fbd00e70884353020880ba52a1cca856056516853de9bdba03a4c0020c99272f"
+    "assets/journal/mangle-kemalpasa-entry-mirror-stone-detail-600.webp": "2948ea49d1ccc28e48250cb63b81e8c9991f2e64b429ee336fbb8103e13d588e",
+    "assets/journal/mangle-kemalpasa-entry-mirror-stone-detail-1200.webp": "74fbf6bdb0ee1350b91b09f50376cd1c72e294c1a6800420771ed7f6522d78aa",
+    "journal/antre-ayna-arkasi-mangle-dogal-tas-panel.html": "2bb9a2784ecc9a3db0bbe55d41d3ec04b9dc5f452857dc6875bd73b58aa87154",
+    "journal.html": "b2396456e9e4193de6ea631c6daa7cabd47995e0f5d292cbadb5f22280efcf56",
+    "en/journal/hallway-mirror-mangle-natural-stone-wall-panels.html": "f0a90c80681a9d707aa53465bdb024b181f663eab9f0eec5666db6230482586d",
+    "en/journal.html": "ad76d913bb236483045aaa705b7beab61b6159eef85a57fbba9d7f5ec9bb928f",
+    "de/journal/flur-spiegel-mangle-naturstein-wandpaneele.html": "ac281131fe7434b0e483f1f5e0c7f1e048de8d591d284bf72bf2a48bf5beba86",
+    "de/journal.html": "6221e6bcb669d6cea50ee2e1f8a98d995ecfc4bb4899df241910ae70dc7c8d4c",
+    "sitemap.xml": "e81c8cb1cb754c4a7ea2475a87f8dbbd0764efeedec4ebfa2e1e3ce3ac39c15e"
   }
 }
