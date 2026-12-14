@@ -1,14 +1,14 @@
 {
-  "revision": "b2c5386872e24dbf54c553e63646c061664ca0fc",
+  "revision": "4bd46c936bf6406a7830baaf163836c3397ed34c",
   "files": {
-    "assets/journal/ligo-marble-pattern-niche-layout-detail-600.webp": "6a7073bf43bd02a9721056f91af2099c791bbb5f5aae67b87c8f58243e0b356f",
-    "assets/journal/ligo-marble-pattern-niche-layout-detail-1200.webp": "3f3f4ca017d459fb1ba608d0a4da08e12ba237836cdf942220c4d720ae85690f",
-    "journal/duvar-nisi-ozel-cnc-mermer-panel-detayi.html": "8dcb4284b3424f15960b859a23370c1fbb999a943fbfef9e563987772897b714",
-    "journal.html": "8c95888efb0936f887ef4131553b336313c6b51f910f522aaf02c1510ddcee59",
-    "en/journal/bespoke-cnc-marble-panels-for-wall-niches.html": "7ad2a5eeca4c3c0ab755d5fad766c570e58fae538c0205839a557141c33c8f7a",
-    "en/journal.html": "47a11fdb4d2542e053ed78d082f1e14c085fcf3217a6282362f85e1c2ccb620b",
-    "de/journal/wandnische-cnc-marmor-paneele-nach-mass.html": "5004df7374e05a12769db3e23541242351e9dae3d93f0536c8e9da017da40c12",
-    "de/journal.html": "138c1a44d95acc1f98d6dcf71a44a9da6a4c2a28be9557546c1a0879dbbe779d",
-    "sitemap.xml": "d0480478fcdcc8aac99c8c4d6fcf1363a3419b905ec8b0e4d0fe729e6f02b091"
+    "assets/journal/stair-landing-torsion-grey-relief-pattern-600.webp": "0476a6acb572c5f1b9db372e543f01ff5fe1697271a02fbcb106ffd169b19123",
+    "assets/journal/stair-landing-torsion-grey-relief-pattern-1200.webp": "cb286af76e1e4a813269171d6a03fa8b3b60d574d88e57868b65e0da51967fef",
+    "journal/merdiven-sahanligi-cnc-mermer-duvar-paneli.html": "e8209cc8196a27e02fecf0c18a2d05684ebb4eb8a90917e241cc46c11d06ca53",
+    "journal.html": "9cdd886e7e966d398dc4a989f561f38289371b7ef910ed1e622c4544b23eeca7",
+    "en/journal/stair-landing-cnc-marble-wall-panels.html": "a6733eead4cae82469ab8469a0a27d4a81234cf1733e71d8dcc6512a07bd03f6",
+    "en/journal.html": "92050c8301230ea5eb83c1f90445039baee84b416cf2e570f630b88a763fc1da",
+    "de/journal/treppenpodest-cnc-marmor-wandpaneele.html": "f86efb3c74266e872f5e31e97bf6be7064df05def7fd95c1e532e15aadb96bca",
+    "de/journal.html": "6e1027da02d611c611e1e92c403f143324b1be942e9b9c6d47a0a6ece2848584",
+    "sitemap.xml": "1a0491929a3b223c3d85617dd793fd58b1077874be47eb6a0f223a0ecca9e54d"
   }
 }
