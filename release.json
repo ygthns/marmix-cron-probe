@@ -1,14 +1,14 @@
 {
-  "revision": "e6b1459300dfe44117758b38fd82bbf93d79e976",
+  "revision": "4c3d6f03ac472d061da649eae2035dd0c8af4b13",
   "files": {
-    "assets/journal/surface-design-show-sesmari-limra-relief-600.webp": "5e0adbd249a529c2e2f650087addf2373bded9f1416626a6718c401aa1c32a41",
-    "assets/journal/surface-design-show-sesmari-limra-relief-1200.webp": "4a790113f924260e9f5a5532e5ff80c2c35bfbf77be45177318d114bb6b9a879",
-    "journal/londra-surface-design-show-2027-dogal-tas-numune.html": "6c6c4a0cc56c165fcf57b620543b1f7bd123a5992ae6909a11148da5e37784c0",
-    "journal.html": "86ccc50f8d8186fbf5f0bb3cefc62964119c696a77021958180e56c8839d7363",
-    "en/journal/london-surface-design-show-2027-natural-stone-samples.html": "43433ebaf73bb22e8719bddb508e08d79f36b828b9b754dabb9e2b4a49300997",
-    "en/journal.html": "7bfc7009ae718f76865add79d3a97abfc58c1c29cc03bc89d398f1144914cda1",
-    "de/journal/london-surface-design-show-2027-natursteinmuster.html": "3028ff38eb45b541d51dafa12d4c28b54705ad74989be71b81982c168fe538bf",
-    "de/journal.html": "62ff63fef392ec5d151561e0993732618294b9b740e16b60ffd02ce0622c04a2",
-    "sitemap.xml": "b38b240e78a8b86b3794da37714da2a1b9fe5194d9a7df29a38bd30fc2d9e77f"
+    "assets/journal/ligo-marble-panel-joint-sample-detail-600.webp": "4f26a7bce71504574d888108ac74507c9886ae142e3c238c0f09bdeff77576bb",
+    "assets/journal/ligo-marble-panel-joint-sample-detail-1200.webp": "01ffce749004c5f336dd8234e5535b7d57c0f189223982f8288b60e11474a9c8",
+    "journal/uc-boyutlu-mermer-duvar-paneli-derz-numunesi.html": "b12c4e12e741d5bc3a0f689dba0e48a26e18376e88f95a400c1ffa6561c2ca9c",
+    "journal.html": "8f4605feeddef47e356661087315ec64519d804ef43b5fa97f907cd9337d8d2d",
+    "en/journal/3d-marble-wall-panel-joint-samples.html": "37230640611e05846b61965697fb3e07afa8a47e2dd2cd0d1bccd47f7390de7a",
+    "en/journal.html": "5910f6b4a2564ac84f7b08e73ccb60fe925c865f38641decdbc37199eec1b759",
+    "de/journal/3d-marmor-wandpaneele-fugen-muster.html": "e5898b002747d509ffdacb4b5225ed22dd4e37ad9baf42ad9946d1a757ce9b7c",
+    "de/journal.html": "a86f4ef47d8a9007deeb6ea4cafb5545de34b551cd41ef919ccdeaa937047ca9",
+    "sitemap.xml": "6eb37f4e592811db4fd6f0c294da6026859debbbde3f882493d4e838464fbae7"
   }
 }
