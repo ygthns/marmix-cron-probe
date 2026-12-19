@@ -1,14 +1,14 @@
 {
-  "revision": "b9ae1967edfa282912a4ba3061eb67a11b954c9b",
+  "revision": "a07d38c644f1c97af3faf8367ed9a71c5ddda52c",
   "files": {
-    "assets/journal/origo-marble-upholstery-palette-600.webp": "78a8c58a3a423dde13e08898131a49ba07b8f054b4c10128c615ef479573f033",
-    "assets/journal/origo-marble-upholstery-palette-1200.webp": "670381ea1cba29fd043cf6cb8e9c22305dc6235006e625d600a7f074b7619235",
-    "journal/koltuk-kumasi-origo-mermer-duvar-paleti.html": "ea419bc7ecfc767f7d6a7c85b027c9afa75372a348f79394a297df2571297aa5",
-    "journal.html": "ae6c7ac39576925e329224a4f9210731f79a47af8721ed5cf502f6f79e426d3c",
-    "en/journal/sofa-upholstery-origo-marble-wall-palette.html": "89c41d1079c1f166f8aef7aa14077448968ea92e1a0ce943939b05de25da9228",
-    "en/journal.html": "ae83bf042c3d7afe70e59e5cfa813b2999e36ea7482da29f7724b0e1ebf7b5a0",
-    "de/journal/sofastoff-origo-marmor-wand-farbpalette.html": "f40f45f3987dfca561c46f98de0106866ad49dab654078841741cacbe7bdac9c",
-    "de/journal.html": "b94ce5e8b28948e15d17bbf2c14559abb68a323c6ac009d04dea3cd96abf548d",
-    "sitemap.xml": "a21dd9e1246b23695841acf5e7c037701949c76dd3fbf2300d4112708669f171"
+    "assets/journal/cratix-travertine-curved-wall-sample-600.webp": "85ea5b96fc45a69459e95f7fc9a4db19bcb11a3fbbf877eb9cfe4175a5c6a500",
+    "assets/journal/cratix-travertine-curved-wall-sample-1200.webp": "6722fa9b1a60b23d9657905b7e3d7e069b4404e1fe5e17b6396e65c684a2e626",
+    "journal/kavisli-duvar-cnc-dogal-tas-panel-teklif.html": "a26531dd136a54b40a58d0af4306b91a7027ca6229ea1386c64bc8359200933d",
+    "journal.html": "282ae09fa4c85d4c9b0414111932d5052c8b2e790f7a405975f7ded08cff3441",
+    "en/journal/curved-wall-cnc-natural-stone-panel-quote.html": "9869c2469515c9ab6c7e643c41513031bac86696eac606783a124dffbb7833c1",
+    "en/journal.html": "99a8be6492734b2a67d0b54c5d7ba874f5f7b7e0089beaa7672e492b1d46b0ac",
+    "de/journal/gebogene-wand-cnc-natursteinpaneele-angebot.html": "b31081d202ed4e8daaf988fd7a59cd3b40e35188bf741a268ce505f71ceadda7",
+    "de/journal.html": "9debfcc57daef4f13bbefc6a529fde0ea8c27bfbeb54e609f1c2981aea5badb6",
+    "sitemap.xml": "060774146f5f8e54be68ba02f22c699110f228a3fe5432f55b0f1e4e4f139e78"
   }
 }
