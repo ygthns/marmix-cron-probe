@@ -1,14 +1,14 @@
 {
-  "revision": "a07d38c644f1c97af3faf8367ed9a71c5ddda52c",
+  "revision": "b0c5df581c5604f7ac84c42533ebb93aad24aac1",
   "files": {
-    "assets/journal/cratix-travertine-curved-wall-sample-600.webp": "85ea5b96fc45a69459e95f7fc9a4db19bcb11a3fbbf877eb9cfe4175a5c6a500",
-    "assets/journal/cratix-travertine-curved-wall-sample-1200.webp": "6722fa9b1a60b23d9657905b7e3d7e069b4404e1fe5e17b6396e65c684a2e626",
-    "journal/kavisli-duvar-cnc-dogal-tas-panel-teklif.html": "a26531dd136a54b40a58d0af4306b91a7027ca6229ea1386c64bc8359200933d",
-    "journal.html": "282ae09fa4c85d4c9b0414111932d5052c8b2e790f7a405975f7ded08cff3441",
-    "en/journal/curved-wall-cnc-natural-stone-panel-quote.html": "9869c2469515c9ab6c7e643c41513031bac86696eac606783a124dffbb7833c1",
-    "en/journal.html": "99a8be6492734b2a67d0b54c5d7ba874f5f7b7e0089beaa7672e492b1d46b0ac",
-    "de/journal/gebogene-wand-cnc-natursteinpaneele-angebot.html": "b31081d202ed4e8daaf988fd7a59cd3b40e35188bf741a268ce505f71ceadda7",
-    "de/journal.html": "9debfcc57daef4f13bbefc6a529fde0ea8c27bfbeb54e609f1c2981aea5badb6",
-    "sitemap.xml": "060774146f5f8e54be68ba02f22c699110f228a3fe5432f55b0f1e4e4f139e78"
+    "assets/journal/coverings-2027-sonic-burgundy-marble-600.webp": "f53b77df5c27276343630d4eb0dfd1a8712d3b15992398a672f97cbff842211c",
+    "assets/journal/coverings-2027-sonic-burgundy-marble-1200.webp": "4fe47f5e9c921b97fdbe0028ac311c9d2956179d74b5ae7abf072608755dcd07",
+    "journal/coverings-2027-orlando-beyaz-visne-mermer-numune.html": "331022769c8d41ade6ab82cd20cacc795d22d4bb06957f09fa4a9d14842f17e3",
+    "journal.html": "d91a55c8398c30eacb5ab616339e8a6db1dc3489394a1409928c1f8f83b03a8d",
+    "en/journal/coverings-2027-orlando-white-burgundy-marble-samples.html": "0dfb58f1892bdcf93ecfbd9e762edbb1f42a890f5c5a68d05dc738e6add49703",
+    "en/journal.html": "117991dbd7b5c969e88e064b885634415c73065db8ab84c4710c99c4254ee336",
+    "de/journal/coverings-2027-orlando-weisser-weinroter-marmor-muster.html": "0b9297532cf196014f391648ba45b62f6cf78e99738abc4a4ee9fef9326753ef",
+    "de/journal.html": "ec91c032f7a55a7f21acbc9d55c138b791644c630ff080cfae8dc57466a1f58e",
+    "sitemap.xml": "7ec1af4b9825a129739a21f0c94fbe82d42084269da54fba1edbf84bd33f1b5f"
   }
 }
