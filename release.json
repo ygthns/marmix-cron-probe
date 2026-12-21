@@ -1,14 +1,14 @@
 {
-  "revision": "b0c5df581c5604f7ac84c42533ebb93aad24aac1",
+  "revision": "3b14eec8019eaa648b128d94d669fc50e122c8f8",
   "files": {
-    "assets/journal/coverings-2027-sonic-burgundy-marble-600.webp": "f53b77df5c27276343630d4eb0dfd1a8712d3b15992398a672f97cbff842211c",
-    "assets/journal/coverings-2027-sonic-burgundy-marble-1200.webp": "4fe47f5e9c921b97fdbe0028ac311c9d2956179d74b5ae7abf072608755dcd07",
-    "journal/coverings-2027-orlando-beyaz-visne-mermer-numune.html": "331022769c8d41ade6ab82cd20cacc795d22d4bb06957f09fa4a9d14842f17e3",
-    "journal.html": "d91a55c8398c30eacb5ab616339e8a6db1dc3489394a1409928c1f8f83b03a8d",
-    "en/journal/coverings-2027-orlando-white-burgundy-marble-samples.html": "0dfb58f1892bdcf93ecfbd9e762edbb1f42a890f5c5a68d05dc738e6add49703",
-    "en/journal.html": "117991dbd7b5c969e88e064b885634415c73065db8ab84c4710c99c4254ee336",
-    "de/journal/coverings-2027-orlando-weisser-weinroter-marmor-muster.html": "0b9297532cf196014f391648ba45b62f6cf78e99738abc4a4ee9fef9326753ef",
-    "de/journal.html": "ec91c032f7a55a7f21acbc9d55c138b791644c630ff080cfae8dc57466a1f58e",
-    "sitemap.xml": "7ec1af4b9825a129739a21f0c94fbe82d42084269da54fba1edbf84bd33f1b5f"
+    "assets/journal/torsion-green-marble-metal-finish-sample-600.webp": "196b5808230de5baa9d8426010f50e1095969218e0feff14bd26f3dc3bc24886",
+    "assets/journal/torsion-green-marble-metal-finish-sample-1200.webp": "a920c729b72ff2a0da8a5af962ec8fb34877c2b7bf7d9668d7aeb365e02c1be2",
+    "journal/yesil-mermer-geometrik-rolyef-pirinc-bronz-numune.html": "cc184108b1718158d1cbf6397da9c66588c67e9c81a89a29030d623cbb63f15f",
+    "journal.html": "476633af84a1c3481032684352140509782b68edf422b7cecfb23d93c4478f0e",
+    "en/journal/green-marble-geometric-relief-brass-bronze-samples.html": "f3d6d68cf8edda59c24bcf4595907c19b961e06502e620d6b86e392c1177f835",
+    "en/journal.html": "148b54f03d292a3ca640bbcc388726a0271794513a1180fdd629ab83e6d09054",
+    "de/journal/gruener-marmor-geometrisches-relief-messing-bronze-muster.html": "6e5395ee18c038f66c392a56d57895d318f24ab03d32404f5905ab75353e1290",
+    "de/journal.html": "929bc3e926dbd4c76047f7021ab9d8f31109337f3deb24950f5f11af6f754e04",
+    "sitemap.xml": "88baca429ecae199df87f478aa8c563d005d12eb2c18c3cea5dae88f375f485f"
   }
 }
