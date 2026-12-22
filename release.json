@@ -1,14 +1,14 @@
 {
-  "revision": "3b14eec8019eaa648b128d94d669fc50e122c8f8",
+  "revision": "04a1ed1e52b116bdd545fbfce3afbbacaede755b",
   "files": {
-    "assets/journal/torsion-green-marble-metal-finish-sample-600.webp": "196b5808230de5baa9d8426010f50e1095969218e0feff14bd26f3dc3bc24886",
-    "assets/journal/torsion-green-marble-metal-finish-sample-1200.webp": "a920c729b72ff2a0da8a5af962ec8fb34877c2b7bf7d9668d7aeb365e02c1be2",
-    "journal/yesil-mermer-geometrik-rolyef-pirinc-bronz-numune.html": "cc184108b1718158d1cbf6397da9c66588c67e9c81a89a29030d623cbb63f15f",
-    "journal.html": "476633af84a1c3481032684352140509782b68edf422b7cecfb23d93c4478f0e",
-    "en/journal/green-marble-geometric-relief-brass-bronze-samples.html": "f3d6d68cf8edda59c24bcf4595907c19b961e06502e620d6b86e392c1177f835",
-    "en/journal.html": "148b54f03d292a3ca640bbcc388726a0271794513a1180fdd629ab83e6d09054",
-    "de/journal/gruener-marmor-geometrisches-relief-messing-bronze-muster.html": "6e5395ee18c038f66c392a56d57895d318f24ab03d32404f5905ab75353e1290",
-    "de/journal.html": "929bc3e926dbd4c76047f7021ab9d8f31109337f3deb24950f5f11af6f754e04",
-    "sitemap.xml": "88baca429ecae199df87f478aa8c563d005d12eb2c18c3cea5dae88f375f485f"
+    "assets/journal/anora-travertine-anatolian-border-600.webp": "b7d4f9f0e3782ed24200c165d8de87991b24d28025e74d984c9bc54e498a334c",
+    "assets/journal/anora-travertine-anatolian-border-1200.webp": "aa86f201e3f6e2c5314e6e78b3416d639bc2af12989b7c57d67b919947c402e0",
+    "journal/anora-anadolu-motifli-traverten-duvar-borduru.html": "dfa08078ec29b10c3ea4e1611dfc36ac5dfde246e3eaafa6cb6e264b15fad981",
+    "journal.html": "54014cd71cdcda5d56a2ff9d201a6d590bce0208f6c880b7bceab96611621a79",
+    "en/journal/anora-anatolian-travertine-wall-border.html": "9d135b30cea4e15f75d9f2b9de6800790c8495c21a0f1e9af543aa5aee3a18ba",
+    "en/journal.html": "5a31f416278408f47438c55d0697789999fb29555a7e06ff7c2419392269c4b6",
+    "de/journal/anora-travertin-wandborduere-anatolische-motive.html": "657be528ecb33035a322371089bb0c224cff8295e9d26dcc928284c2ff7abb91",
+    "de/journal.html": "9b9465afc93f5c9ea1de96c503545c412832c9d1e40917260aaeb9efc2b7c4b7",
+    "sitemap.xml": "2b542b2d2f3095694644a4199fbfab18712949c822fbf497a4596d08f3f1763d"
   }
 }
