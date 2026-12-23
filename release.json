@@ -1,14 +1,9 @@
 {
-  "revision": "4e97f1d93ec378501b1cedb94f3f3a0b86983971",
+  "revision": "968114353c19f3ebc0da74a7228a912f82ff230a",
   "files": {
-    "assets/journal/marble-izmir-2027-sesmari-limra-relief-600.webp": "1c09ae9bbff2b00231350f4f2c55ba3b0bb0819f101918b791c762564307449d",
-    "assets/journal/marble-izmir-2027-sesmari-limra-relief-1200.webp": "0b247782ca92335694e9e55793755c5499fb741776115cff3d847a67dec9b2ef",
-    "journal/marble-izmir-2027-yazit-motifli-limra-duvar-panelleri.html": "6a521564f78a4ce1985027acfca7beb30aa6a763468c23add06ad7a404fdafd4",
-    "journal.html": "2ba7ca7e0a4f4188174b6ea6ade2ebeb9c01221c29c15ff51af3ee6c6890823b",
-    "en/journal/marble-izmir-2027-inscription-inspired-limestone-wall-panels.html": "9ef533399483a5f3d2a6de6888415db972bf238c39dbdbd8e27dd8ad2851d7d5",
-    "en/journal.html": "8067a8cf04d611d341e0c14b10fe795b9fe16f6dc5696f26c583bec94a68fdf6",
-    "de/journal/marble-izmir-2027-limra-wandplatten-antike-motive.html": "8e9c5bb295c1338ec235767f10fc3aaa11c48dc521b2241f9b3f561b89aaa41f",
-    "de/journal.html": "507ccb195b823b5b46a66e268d4b205551e16d83d1ea38b8908c546422e57f38",
-    "sitemap.xml": "82d5e809bf33af8afcb17e1e82a8f27555666e9c752ad9bc63daf64dbe9431c3"
+    "journal.html": "210cd4d56a8c36ac9a418f603b58756751d1725d35a70f3bc099235a3c18c329",
+    "en/journal.html": "ef27d442feca8cea6d146feab896e37d054bc3f831d411e6e3f4cfaf5901fd93",
+    "de/journal.html": "6e0f33c169c9e2b22e6fb9b44885d9bc0caee67e1e09344a99fc4c353433e8c1",
+    "sitemap.xml": "842485c3afa52927514dd0efc077f9e472bd558059a07880ab8397da3230f43d"
   }
 }
