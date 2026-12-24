@@ -1,9 +1,14 @@
 {
-  "revision": "968114353c19f3ebc0da74a7228a912f82ff230a",
+  "revision": "b6ae715d424ec7543cd1b426c9dc209cab825ea9",
   "files": {
-    "journal.html": "210cd4d56a8c36ac9a418f603b58756751d1725d35a70f3bc099235a3c18c329",
-    "en/journal.html": "ef27d442feca8cea6d146feab896e37d054bc3f831d411e6e3f4cfaf5901fd93",
-    "de/journal.html": "6e0f33c169c9e2b22e6fb9b44885d9bc0caee67e1e09344a99fc4c353433e8c1",
-    "sitemap.xml": "842485c3afa52927514dd0efc077f9e472bd558059a07880ab8397da3230f43d"
+    "assets/journal/marble-wall-sloped-ceiling-dimensions-600.webp": "dc95c37ccb426510d1e08a2b118d0351f34cad507ca656585c885ca1ced1fd43",
+    "assets/journal/marble-wall-sloped-ceiling-dimensions-1200.webp": "f9ed87cda8dfa8b49ad6b809dea96d443deb9aa9f3eb729ccc34823d16cd8ace",
+    "journal/egimli-tavan-mermer-duvar-paneli-olcu-teklif.html": "19b597e2f1d2135298434021bcc8042fdc5265e5f25db7037fb39ff5c13e4af3",
+    "journal.html": "68cdeb69b7dee4bdd6b1992f7a8303e446244e53586f80e59097f33ce17c7145",
+    "en/journal/marble-wall-panels-sloping-ceiling-measurements.html": "a26a5f489981435032e4419f1a80e301ebb4da8027321afcd6f96bca87c9176b",
+    "en/journal.html": "fd96715ea8b9aff57c9795226ecd8e9c71db8d4fe3763afcf023e7f6ebc62a17",
+    "de/journal/marmor-wandplatten-dachschraege-aufmass.html": "b9a8cd30b414254268c3d30637aa1d1bdc28afe95457a682cf0ddb668c269e58",
+    "de/journal.html": "cc7633f54dbae274422598bf607f94516d359ac90a792db5176ca6a2fc88fc1b",
+    "sitemap.xml": "fc9c16f20873f2c6c6f0d5d6fe231641d3b145b4e6d6d05f5dd8930328e0f6f8"
   }
 }
