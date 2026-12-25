@@ -1,14 +1,14 @@
 {
-  "revision": "b6ae715d424ec7543cd1b426c9dc209cab825ea9",
+  "revision": "a4a8da9abc153c1ac06ae8ed2677b6f9c09065e1",
   "files": {
-    "assets/journal/marble-wall-sloped-ceiling-dimensions-600.webp": "dc95c37ccb426510d1e08a2b118d0351f34cad507ca656585c885ca1ced1fd43",
-    "assets/journal/marble-wall-sloped-ceiling-dimensions-1200.webp": "f9ed87cda8dfa8b49ad6b809dea96d443deb9aa9f3eb729ccc34823d16cd8ace",
-    "journal/egimli-tavan-mermer-duvar-paneli-olcu-teklif.html": "19b597e2f1d2135298434021bcc8042fdc5265e5f25db7037fb39ff5c13e4af3",
-    "journal.html": "68cdeb69b7dee4bdd6b1992f7a8303e446244e53586f80e59097f33ce17c7145",
-    "en/journal/marble-wall-panels-sloping-ceiling-measurements.html": "a26a5f489981435032e4419f1a80e301ebb4da8027321afcd6f96bca87c9176b",
-    "en/journal.html": "fd96715ea8b9aff57c9795226ecd8e9c71db8d4fe3763afcf023e7f6ebc62a17",
-    "de/journal/marmor-wandplatten-dachschraege-aufmass.html": "b9a8cd30b414254268c3d30637aa1d1bdc28afe95457a682cf0ddb668c269e58",
-    "de/journal.html": "cc7633f54dbae274422598bf607f94516d359ac90a792db5176ca6a2fc88fc1b",
-    "sitemap.xml": "fc9c16f20873f2c6c6f0d5d6fe231641d3b145b4e6d6d05f5dd8930328e0f6f8"
+    "assets/journal/grey-travertine-pores-carving-comparison-600.webp": "9e9597e32db32416a5fb7bf4eb75f935c17a6f38eb52355fe5a9f1cca5b362fb",
+    "assets/journal/grey-travertine-pores-carving-comparison-1200.webp": "92af400605ec4ea2705e2efa11a701515f3a0fed01c3e1a2e8ec24dbdadb7471",
+    "journal/gri-traverten-numunesi-gozenek-oyma-motif.html": "0705ec49d8cca5537aa4e524c197747a6134811ec8230bfeeea113db11e345c0",
+    "journal.html": "33fe586e4fec3b58d185774be34c7b52c2778cb0d8b511c9d3e7cdc293f5e771",
+    "en/journal/grey-travertine-samples-natural-pores-carved-pattern.html": "d6c1f42151c3feffd266335b9a8f89fd67a7f67dfc5f522388d2acb49ea52f46",
+    "en/journal.html": "88ee02bf24829cc4d4b506f9be4864d1dc91ca505604045e49f29f0b2cea3e55",
+    "de/journal/grauer-travertin-muster-poren-und-relief.html": "91e2e971eec803ec206200568340c2090c6aab3b8363ac14f4b95f29defd4a00",
+    "de/journal.html": "6549556fcc1597763438991600cd57e8b8ad9a7ab3ecf637df0829ffbab8fc0e",
+    "sitemap.xml": "160f791f8865375a47130c3315e7e4896f08e1a6b967e38d706bb90468244eea"
   }
 }
