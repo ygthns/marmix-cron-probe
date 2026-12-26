@@ -1,14 +1,14 @@
 {
-  "revision": "a4a8da9abc153c1ac06ae8ed2677b6f9c09065e1",
+  "revision": "a916a135dcda84de75c02dd5a13b9fe0128c3b98",
   "files": {
-    "assets/journal/grey-travertine-pores-carving-comparison-600.webp": "9e9597e32db32416a5fb7bf4eb75f935c17a6f38eb52355fe5a9f1cca5b362fb",
-    "assets/journal/grey-travertine-pores-carving-comparison-1200.webp": "92af400605ec4ea2705e2efa11a701515f3a0fed01c3e1a2e8ec24dbdadb7471",
-    "journal/gri-traverten-numunesi-gozenek-oyma-motif.html": "0705ec49d8cca5537aa4e524c197747a6134811ec8230bfeeea113db11e345c0",
-    "journal.html": "33fe586e4fec3b58d185774be34c7b52c2778cb0d8b511c9d3e7cdc293f5e771",
-    "en/journal/grey-travertine-samples-natural-pores-carved-pattern.html": "d6c1f42151c3feffd266335b9a8f89fd67a7f67dfc5f522388d2acb49ea52f46",
-    "en/journal.html": "88ee02bf24829cc4d4b506f9be4864d1dc91ca505604045e49f29f0b2cea3e55",
-    "de/journal/grauer-travertin-muster-poren-und-relief.html": "91e2e971eec803ec206200568340c2090c6aab3b8363ac14f4b95f29defd4a00",
-    "de/journal.html": "6549556fcc1597763438991600cd57e8b8ad9a7ab3ecf637df0829ffbab8fc0e",
-    "sitemap.xml": "160f791f8865375a47130c3315e7e4896f08e1a6b967e38d706bb90468244eea"
+    "assets/journal/cnc-marble-groove-section-600.webp": "58fb0f085b6418028cca18856a7b760b342ba8ff7e5d9493076f20c821c060aa",
+    "assets/journal/cnc-marble-groove-section-1200.webp": "695e90b90beda465d3e0a29249ef44c504b9fa0068d2c6db2c48b6e11b8755be",
+    "journal/cnc-mermer-duvar-paneli-oluk-kesiti.html": "8a68b3709d358553b5648f26a3ca79cf19b0a69f7aa87aee2aecde70d2319a46",
+    "journal.html": "e5afc369ce154b9cfd61451c000b5462b68f097f3798daceaef6020b90e987ef",
+    "en/journal/cnc-marble-wall-panels-groove-profile.html": "47683970094c1666d8bb258abf66fb53d8704961a66fd0044e86c34aea6277b9",
+    "en/journal.html": "413c54a22cddb6eab2fd040b815f9f972d42a412ce55b910c0b8ac39b26778e9",
+    "de/journal/cnc-marmor-wandplatten-nutprofil.html": "f01550d713791ccde3df0804cab75cfd1c40333359e03173f3ac981dd811ed9f",
+    "de/journal.html": "e558b4130f8464c96585e6ce0fe9e9e42ae57e73ad0065cc3b5a641b0b2409ba",
+    "sitemap.xml": "ff82106b50d0fde75e5dd006e15e867e4408685c921aad720c8cfd69b4ec60a4"
   }
 }
