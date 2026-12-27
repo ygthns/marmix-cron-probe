@@ -1,14 +1,14 @@
 {
-  "revision": "a916a135dcda84de75c02dd5a13b9fe0128c3b98",
+  "revision": "dc52ab83ca103e2dfdfd2b726752d4d2bf5d3ee7",
   "files": {
-    "assets/journal/cnc-marble-groove-section-600.webp": "58fb0f085b6418028cca18856a7b760b342ba8ff7e5d9493076f20c821c060aa",
-    "assets/journal/cnc-marble-groove-section-1200.webp": "695e90b90beda465d3e0a29249ef44c504b9fa0068d2c6db2c48b6e11b8755be",
-    "journal/cnc-mermer-duvar-paneli-oluk-kesiti.html": "8a68b3709d358553b5648f26a3ca79cf19b0a69f7aa87aee2aecde70d2319a46",
-    "journal.html": "e5afc369ce154b9cfd61451c000b5462b68f097f3798daceaef6020b90e987ef",
-    "en/journal/cnc-marble-wall-panels-groove-profile.html": "47683970094c1666d8bb258abf66fb53d8704961a66fd0044e86c34aea6277b9",
-    "en/journal.html": "413c54a22cddb6eab2fd040b815f9f972d42a412ce55b910c0b8ac39b26778e9",
-    "de/journal/cnc-marmor-wandplatten-nutprofil.html": "f01550d713791ccde3df0804cab75cfd1c40333359e03173f3ac981dd811ed9f",
-    "de/journal.html": "e558b4130f8464c96585e6ce0fe9e9e42ae57e73ad0065cc3b5a641b0b2409ba",
-    "sitemap.xml": "ff82106b50d0fde75e5dd006e15e867e4408685c921aad720c8cfd69b4ec60a4"
+    "assets/journal/marble-panel-edge-comparison-600.webp": "38a1dcbc3c6b02de866a6c2a9b26938b3c1b4b642cca47f04ca977c2dc2baadc",
+    "assets/journal/marble-panel-edge-comparison-1200.webp": "4138dfd42cf75db950cde3c2b77103281e1b6b867adbb716ac81062d1632529f",
+    "journal/mermer-gorunumlu-panel-dogal-mermer-numune.html": "373508b1f395a1a0b0fc0647f7b36723da9aca91ecf061c13a85c17e4ef60253",
+    "journal.html": "1111d0c317b01c0f081c6827d86be602cf392335497a8939b090b9aef89ae06d",
+    "en/journal/marble-look-panel-natural-marble-sample.html": "59fd414089bace4e8f627b58ad8d300edfdf899fcf316ddf3b33d179ac35e63f",
+    "en/journal.html": "363dd5b8f803719adbeee12ea0cdbcb7fe6fbe35d6f2ed295b7933c0eda04af6",
+    "de/journal/wandpaneel-marmoroptik-naturmarmor-muster.html": "22a8814e2f63892b1bc6882bca3abd7b2a2facfa62cded0e19ebab5158a56ca6",
+    "de/journal.html": "8c0ed0bbedf637601e3915380511706e70a5da471b3e8cad91af085103a6505a",
+    "sitemap.xml": "b4313c1d6c8aed3ad24f92e20202c18e65c8e3306f3186cd78f2b1425f02bad9"
   }
 }
