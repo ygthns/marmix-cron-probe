@@ -1,14 +1,14 @@
 {
-  "revision": "dc52ab83ca103e2dfdfd2b726752d4d2bf5d3ee7",
+  "revision": "3659792294331b78633082db122e4635268e9949",
   "files": {
-    "assets/journal/marble-panel-edge-comparison-600.webp": "38a1dcbc3c6b02de866a6c2a9b26938b3c1b4b642cca47f04ca977c2dc2baadc",
-    "assets/journal/marble-panel-edge-comparison-1200.webp": "4138dfd42cf75db950cde3c2b77103281e1b6b867adbb716ac81062d1632529f",
-    "journal/mermer-gorunumlu-panel-dogal-mermer-numune.html": "373508b1f395a1a0b0fc0647f7b36723da9aca91ecf061c13a85c17e4ef60253",
-    "journal.html": "1111d0c317b01c0f081c6827d86be602cf392335497a8939b090b9aef89ae06d",
-    "en/journal/marble-look-panel-natural-marble-sample.html": "59fd414089bace4e8f627b58ad8d300edfdf899fcf316ddf3b33d179ac35e63f",
-    "en/journal.html": "363dd5b8f803719adbeee12ea0cdbcb7fe6fbe35d6f2ed295b7933c0eda04af6",
-    "de/journal/wandpaneel-marmoroptik-naturmarmor-muster.html": "22a8814e2f63892b1bc6882bca3abd7b2a2facfa62cded0e19ebab5158a56ca6",
-    "de/journal.html": "8c0ed0bbedf637601e3915380511706e70a5da471b3e8cad91af085103a6505a",
-    "sitemap.xml": "b4313c1d6c8aed3ad24f92e20202c18e65c8e3306f3186cd78f2b1425f02bad9"
+    "assets/journal/marmix-interiordaily-sesmari-takot-600.webp": "8642327c8c040d02b682baae2701375d3adca03672d0e4557683b8f518e03a30",
+    "assets/journal/marmix-interiordaily-sesmari-takot-1200.webp": "c5ee4becef370ca6712114785f5c6291e29e14424a20cfa46903d9a88475edb5",
+    "journal/interiordaily-marmix-ingiltere-showroom-limra.html": "08decca35c39a65492f89e30dff1325c52907405d3b3cd84d7dc00dc591599ea",
+    "journal.html": "2fa56effa3ffd2faad009917773d32bd31b621cd67cde5e51c10b8aeb1e34a18",
+    "en/journal/interiordaily-marmix-uk-showroom-limra.html": "2cca87727c0024ae3541d3d06a165c264226f4b77c5b327345bcc917ff52ec98",
+    "en/journal.html": "cc275ee22e4bc30c6ddbff948a1b00508fd6831637b61ee683589ecfb8bb6205",
+    "de/journal/interiordaily-marmix-grossbritannien-showroom-limra.html": "3aa14f62332b7e7c01cd307380b3153633bfd88b39fcc63611361d6ddabae0b6",
+    "de/journal.html": "b392325e8cb34fc555a6623944ce1969e3df306d363848e4495c0348f263e0a4",
+    "sitemap.xml": "a6824458c5f1f4685f8f3b6b84b6620c28cb237dba6a8793d68725a1a013dc07"
   }
 }
