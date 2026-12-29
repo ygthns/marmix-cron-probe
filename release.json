@@ -1,16 +1,14 @@
 {
-  "revision": "3f4f72d74f0fb8fc1abc36b540320eac27c75c68",
+  "revision": "467b6bfdf902e70f8e0e4397ebf2bea237dd2728",
   "files": {
-    "assets/journal/torsion-green-raw-polished-marble.jpg": "ccdcf985dbba4d12477d0028e9c2d35509947a68dd8094a3f35a778772d45028",
-    "assets/journal/torsion-green-carved-relief.webp": "482139ccb9d3c13e637f1d3152b03daa4624f4397cbb55537464239188a7dd0d",
-    "assets/journal/torsion-green-module-pattern.webp": "98427796ea2e3b668782e9ed5ca4978313e7a7b5027076cc86e73ef08f0ed0d8",
-    "assets/journal/torsion-green-raw-polished-marble-600.webp": "4756be18647833031be5f9fcc7ef729d636340d59061bcdf96a68898ac92c632",
-    "en/journal/torsion-green-raw-polished-marble.html": "b966b839c7621e69ab23106b7dba2cbce0c2156215adc0ef75acb30301afa6cc",
-    "en/journal.html": "9fd5fea5a4d937f1a645820459524a4d235f149c4165a6eb30f7c47c83f91308",
-    "journal/torsion-green-ham-ve-cilali-yesil-mermer.html": "e04e232affda63fd3c2a6de3e375250bb7771714d4d29c791043b56dec062ecc",
-    "journal.html": "ffbf247f9b2a68c008abb126ffb719af4035a852223a2e98b0b619bba5cc82e9",
-    "de/journal/torsion-green-roher-und-polierter-marmor.html": "fad991cf02c587ab7ca085ab2f28f725fcff2d76c39d5d8ac4a194b2215fa654",
-    "de/journal.html": "3ec2a9ae056d12bb7b900488f0eb194adf7185b8f917fb1eeb4e8b64e471e6ea",
-    "sitemap.xml": "5444917de2991424777343038f12b1f91529bb26f1aa5ec5afe5d20438040a33"
+    "assets/journal/marmix-tv-wall-visible-stone-pattern-600.webp": "8d0aa3b91ac64b1e544abd88a67fd3c9dbd7a9c8164c3ed8bf670d379ee85456",
+    "assets/journal/marmix-tv-wall-visible-stone-pattern-1200.webp": "d44cd208f3bfef0e1004a8b13a9dd6995e1b14254db468ecb7a64aa55c9ac796",
+    "journal/tv-buyuyunce-mermer-traverten-duvar-motifleri.html": "80e7bfa220de591b68a99fe9991d4ac98f51519c08915b0e1eda24f84133aadd",
+    "journal.html": "1876bb952c497c3e0727892d111bbca900e9cf06f732d058cbce9ab96f458647",
+    "en/journal/larger-tv-marble-travertine-wall-pattern.html": "cfbdf7ffd34a75cdd02ec637051b81da3db673099bb3e96e2483bfbaaed0f43f",
+    "en/journal.html": "80b072b0c49e34535c58980bb8e6ae25dc59fd6a92db82a7c43171719c477cb0",
+    "de/journal/groesserer-fernseher-marmor-travertin-wandmuster.html": "4fb9004cee8647ee073ceecc51f899494295795c74eb1be6577134f3068256b5",
+    "de/journal.html": "d2ad9c292f4ca09c4edaa4cf2853d6e2ff3fa3319a60bab9f08640e5b3268a91",
+    "sitemap.xml": "d76939e19f21c55136afeb715e98c5de5fec4cb5bdd3d90a8fe2f1365a51a4ee"
   }
 }
