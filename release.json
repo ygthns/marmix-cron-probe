@@ -1,14 +1,21 @@
 {
-  "revision": "e685c3c4d0e14b99bb8bf635deade44f7af44ecf",
+  "revision": "effb67ff1b2e6ed9139e0d564bbadca8b60d72ef",
   "files": {
-    "assets/journal/marmix-bau-2027-mangle-layout-600.webp": "9508e67b92aa1086eba8e6b912de75ca721d9bd0a05b565bb93908284b491a4d",
-    "assets/journal/marmix-bau-2027-mangle-layout-1200.webp": "a75f9925143659b5b3fb347098b90b72657d5088bf17ddc5535ecd918cdae275",
-    "journal/bau-2027-mermer-bazalt-duvar-yerlesimi.html": "87acd9ed4b11109c7e3cebbd7473005132dc32f6af516c6f79dbd7fa949d817c",
-    "journal.html": "e879f15a9e7d31a9a0103424c355f29f79ab90acf7efc2feb8cd8a90cc51545b",
-    "en/journal/bau-2027-marble-basalt-wall-layouts.html": "5cdca961ca7a0b686ac085437d8f40e45fb1f90869f20b0194dca1abd6ac7768",
-    "en/journal.html": "32ea727fcfea4962a53b83861e102d4c9f0280184431303d52175a3c60a3fad6",
-    "de/journal/bau-2027-marmor-basalt-wandgestaltung.html": "37ad6f98401df7987fd5c072beacc3fc2b5718f1101787c5ddcef82c8132fa2a",
-    "de/journal.html": "714057eb070a4d72336f0781b1499a185fa80109e57dc8854c14b8c5c035ea12",
-    "sitemap.xml": "a5ff218770ac3c70ec6a1c127777c666a4512a7064c5ecacdf79a2668d574652"
+    "journal/tv-arkasi-mermer-mi-traverten-mi.html": "601a57a067d0845e09b1deb5abe6a3bd4978d27c9dd4de30b1fae486a99b410a",
+    "en/journal/tv-feature-wall-marble-vs-travertine.html": "eb21dac336306a74ad3f02e3b9ecc4c73f1c9491e4077e4f30a98a1b197c8b14",
+    "de/journal/tv-wand-marmor-oder-travertin.html": "3244c2a51a86d27f68be37033fbc83339d1a0ca962cbb1e970dd413477d1365a",
+    "journal/mermer-gorunumlu-panel-dogal-mermer-numune.html": "ffc7f130220e19ad100ed6769d023cee91b5a431abb73a91f3a2bdaf2e85dd4e",
+    "en/journal/marble-look-panel-natural-marble-sample.html": "78f50fe4995d4458c265c3235211a6d07810416f9785e51a8e360e474677a2b7",
+    "de/journal/wandpaneel-marmoroptik-naturmarmor-muster.html": "767f62b8c4c80fa0a724aabd74d713db191d0bb6943bb81966959ba40382d9ce",
+    "journal/istanbul-dogal-tas-showroom-ziyareti-marmix.html": "757077a32d4593c0a0bc0c16e9fe32258050d176807c784a27f807992336b3b7",
+    "en/journal/natural-stone-showroom-istanbul-marmix-visit.html": "26457019bd18a90e894f83defd4dfba2c5fc32f0cea2c8389020212c90bb6509",
+    "de/journal/naturstein-showroom-istanbul-marmix.html": "3b0d2d452aff924679eba5961b81103fc68bb01123b7d555d4006a351194e651",
+    "journal/showroom-el-isciligi-dogal-tas-duvar-paneli-secimi.html": "7c06431a33009bf196ba73adc55136715fea8975014cdef8ceb924c0f558bbb7",
+    "en/journal/handcrafted-natural-stone-wall-panels-showroom-selection.html": "d8607e6f273644ec8db29a42c4f1bd4c47b1888e4f32ff6065fe85028e1c8fce",
+    "de/journal/handgefertigte-naturstein-wandpaneele-showroom.html": "dd100529d8cae580d9ebf8db7058b76167518e02d1e8acc9a8c9043cc7b9bf12",
+    "journal/marmix-birlesik-krallik-ilk-dogal-tas-sevkiyati.html": "5d15b35d778bfa71e5ed2cee3411872ebc72683c085c0f38218106142baaf2d2",
+    "en/journal/marmix-first-uk-natural-stone-shipment.html": "2f3322684fa4ed858e298e94892987f26e1b0d8a39091febf2feb4fec5183b9a",
+    "de/journal/marmix-erste-natursteinlieferung-grossbritannien.html": "42f4714d36224e1ac4d88173d144acf9df39754d01bd88f9306db11b0970d3f0",
+    "sitemap.xml": "af0c2f1720693301c2a5207241b09e8dee1b2f732cf99c6168dff1b1bb6d90fd"
   }
 }
