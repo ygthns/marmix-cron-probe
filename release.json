@@ -1,14 +1,14 @@
 {
-  "revision": "467b6bfdf902e70f8e0e4397ebf2bea237dd2728",
+  "revision": "e685c3c4d0e14b99bb8bf635deade44f7af44ecf",
   "files": {
-    "assets/journal/marmix-tv-wall-visible-stone-pattern-600.webp": "8d0aa3b91ac64b1e544abd88a67fd3c9dbd7a9c8164c3ed8bf670d379ee85456",
-    "assets/journal/marmix-tv-wall-visible-stone-pattern-1200.webp": "d44cd208f3bfef0e1004a8b13a9dd6995e1b14254db468ecb7a64aa55c9ac796",
-    "journal/tv-buyuyunce-mermer-traverten-duvar-motifleri.html": "80e7bfa220de591b68a99fe9991d4ac98f51519c08915b0e1eda24f84133aadd",
-    "journal.html": "1876bb952c497c3e0727892d111bbca900e9cf06f732d058cbce9ab96f458647",
-    "en/journal/larger-tv-marble-travertine-wall-pattern.html": "cfbdf7ffd34a75cdd02ec637051b81da3db673099bb3e96e2483bfbaaed0f43f",
-    "en/journal.html": "80b072b0c49e34535c58980bb8e6ae25dc59fd6a92db82a7c43171719c477cb0",
-    "de/journal/groesserer-fernseher-marmor-travertin-wandmuster.html": "4fb9004cee8647ee073ceecc51f899494295795c74eb1be6577134f3068256b5",
-    "de/journal.html": "d2ad9c292f4ca09c4edaa4cf2853d6e2ff3fa3319a60bab9f08640e5b3268a91",
-    "sitemap.xml": "d76939e19f21c55136afeb715e98c5de5fec4cb5bdd3d90a8fe2f1365a51a4ee"
+    "assets/journal/marmix-bau-2027-mangle-layout-600.webp": "9508e67b92aa1086eba8e6b912de75ca721d9bd0a05b565bb93908284b491a4d",
+    "assets/journal/marmix-bau-2027-mangle-layout-1200.webp": "a75f9925143659b5b3fb347098b90b72657d5088bf17ddc5535ecd918cdae275",
+    "journal/bau-2027-mermer-bazalt-duvar-yerlesimi.html": "87acd9ed4b11109c7e3cebbd7473005132dc32f6af516c6f79dbd7fa949d817c",
+    "journal.html": "e879f15a9e7d31a9a0103424c355f29f79ab90acf7efc2feb8cd8a90cc51545b",
+    "en/journal/bau-2027-marble-basalt-wall-layouts.html": "5cdca961ca7a0b686ac085437d8f40e45fb1f90869f20b0194dca1abd6ac7768",
+    "en/journal.html": "32ea727fcfea4962a53b83861e102d4c9f0280184431303d52175a3c60a3fad6",
+    "de/journal/bau-2027-marmor-basalt-wandgestaltung.html": "37ad6f98401df7987fd5c072beacc3fc2b5718f1101787c5ddcef82c8132fa2a",
+    "de/journal.html": "714057eb070a4d72336f0781b1499a185fa80109e57dc8854c14b8c5c035ea12",
+    "sitemap.xml": "a5ff218770ac3c70ec6a1c127777c666a4512a7064c5ecacdf79a2668d574652"
   }
 }
