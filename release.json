@@ -1,21 +1,14 @@
 {
-  "revision": "effb67ff1b2e6ed9139e0d564bbadca8b60d72ef",
+  "revision": "4f17209830a40104da91dd5a743533dcc146350d",
   "files": {
-    "journal/tv-arkasi-mermer-mi-traverten-mi.html": "601a57a067d0845e09b1deb5abe6a3bd4978d27c9dd4de30b1fae486a99b410a",
-    "en/journal/tv-feature-wall-marble-vs-travertine.html": "eb21dac336306a74ad3f02e3b9ecc4c73f1c9491e4077e4f30a98a1b197c8b14",
-    "de/journal/tv-wand-marmor-oder-travertin.html": "3244c2a51a86d27f68be37033fbc83339d1a0ca962cbb1e970dd413477d1365a",
-    "journal/mermer-gorunumlu-panel-dogal-mermer-numune.html": "ffc7f130220e19ad100ed6769d023cee91b5a431abb73a91f3a2bdaf2e85dd4e",
-    "en/journal/marble-look-panel-natural-marble-sample.html": "78f50fe4995d4458c265c3235211a6d07810416f9785e51a8e360e474677a2b7",
-    "de/journal/wandpaneel-marmoroptik-naturmarmor-muster.html": "767f62b8c4c80fa0a724aabd74d713db191d0bb6943bb81966959ba40382d9ce",
-    "journal/istanbul-dogal-tas-showroom-ziyareti-marmix.html": "757077a32d4593c0a0bc0c16e9fe32258050d176807c784a27f807992336b3b7",
-    "en/journal/natural-stone-showroom-istanbul-marmix-visit.html": "26457019bd18a90e894f83defd4dfba2c5fc32f0cea2c8389020212c90bb6509",
-    "de/journal/naturstein-showroom-istanbul-marmix.html": "3b0d2d452aff924679eba5961b81103fc68bb01123b7d555d4006a351194e651",
-    "journal/showroom-el-isciligi-dogal-tas-duvar-paneli-secimi.html": "7c06431a33009bf196ba73adc55136715fea8975014cdef8ceb924c0f558bbb7",
-    "en/journal/handcrafted-natural-stone-wall-panels-showroom-selection.html": "d8607e6f273644ec8db29a42c4f1bd4c47b1888e4f32ff6065fe85028e1c8fce",
-    "de/journal/handgefertigte-naturstein-wandpaneele-showroom.html": "dd100529d8cae580d9ebf8db7058b76167518e02d1e8acc9a8c9043cc7b9bf12",
-    "journal/marmix-birlesik-krallik-ilk-dogal-tas-sevkiyati.html": "5d15b35d778bfa71e5ed2cee3411872ebc72683c085c0f38218106142baaf2d2",
-    "en/journal/marmix-first-uk-natural-stone-shipment.html": "2f3322684fa4ed858e298e94892987f26e1b0d8a39091febf2feb4fec5183b9a",
-    "de/journal/marmix-erste-natursteinlieferung-grossbritannien.html": "42f4714d36224e1ac4d88173d144acf9df39754d01bd88f9306db11b0970d3f0",
-    "sitemap.xml": "af0c2f1720693301c2a5207241b09e8dee1b2f732cf99c6168dff1b1bb6d90fd"
+    "assets/journal/marmix-column-four-faces-600.webp": "de28d236555c8b30a9d9d4705de1a4b788c284fb91ca8e94ec6f8a1c642182ed",
+    "assets/journal/marmix-column-four-faces-1200.webp": "d84da2a67392d0728d150e67ed4ecf588d0e8795800754b6fa9cd5ad6a23925c",
+    "journal/mermer-kolon-kaplama-dort-yuz-motif-acilimi.html": "0437e4d07f43d5aba4edbc8adcfd5fc2a4f39a0e95b6458fc3a4e019e1d396cf",
+    "journal.html": "b85510ff38b6aa6c0f1c27fe2fbbc225007a44e74939ac1aee3ea707643493d3",
+    "en/journal/marble-column-cladding-four-face-drawing.html": "a36f1760218b9368658ae91446e5e2590f81dfa247f1b0aaf07de44dec06c80a",
+    "en/journal.html": "eaca1a6b088d5d3de481f0ab0fe558aac5331fe6f8fd7170de7279a857c30db6",
+    "de/journal/marmor-stuetzenverkleidung-abwicklung-vier-seiten.html": "b51a17b6c87cebe4ecf96aceb8a46b272c6abd0ff896c4a7241516b04fd21399",
+    "de/journal.html": "174b232e6bc05647138de68874ec103a3ddfb52df20ba8f5ad81e9b92d3d93e7",
+    "sitemap.xml": "82f0fdca4c6edacf51f9d65100676d44db7663a3bac35c3bd0549d6d857977b6"
   }
 }
