@@ -1,14 +1,14 @@
 {
-  "revision": "47db04aec941f89beeaf859c5785b39bca27046f",
+  "revision": "dd027e2ea98957ec781f2c08277de177aa40a5d4",
   "files": {
-    "assets/journal/marmix-curtain-stack-marble-600.webp": "d717757dd25a5c12de28f3b5a6127c66c8d083581e14df016f21ae2bf78d53da",
-    "assets/journal/marmix-curtain-stack-marble-1200.webp": "07e3f66373ef41b964b9d085f71ea8e5ed7fea9312ef4cac3c183e6b7962d589",
-    "journal/heimtextil-2027-perde-mermer-yatak-basi-duvari.html": "ea2b82439fab2fb68ea274cc980b90b26e2dc9ae93d8a227eb477c44505921dd",
-    "journal.html": "3bd81117df0759e534b93196b2b902786d544d77b6ccf7877531a23d3a5117a0",
-    "en/journal/heimtextil-2027-curtain-stack-marble-headboard-wall.html": "ead5cc9e598296813a67937cd21e1471bfec92b51bcd5acbe2288c12219f86f4",
-    "en/journal.html": "86905982ff3264e63a8946765d97c5768a12e43bd53711dbb40978a8b3a9ecd7",
-    "de/journal/heimtextil-2027-vorhang-marmorwand-kopfende.html": "fbf79a7510acfc80f16d1e765b3496eac33bdf953a7f8c32407b8c12f4f3fb60",
-    "de/journal.html": "1564a44fced62a5aeab3d4d127b5b81b52e2bcd8cbdbaabd41830e8f17437978",
-    "sitemap.xml": "6dffbae311bd335f7bf6d06875d443029978749b0e9cb8b911c7109477e6d2c6"
+    "assets/journal/marmix-limra-relief-section-600.webp": "a853aabc1d4afdd82b708d7b64f5cf4476c95917ddcfaee6942f7dfabe1179d4",
+    "assets/journal/marmix-limra-relief-section-1200.webp": "c70fe78b023ebd57ca90bf27a834db72a3c0cdd0421dcba278ddf275437a3df6",
+    "journal/limra-duvar-paneli-oyma-kabartma-kesit.html": "eb533e055c0e70d00c66f39440fc841fc6a3e700dba3fb885a8ccf1b07c5c8cd",
+    "journal.html": "1c1b91d24d3e467aeee06b271acf92d422feb7928f733dfa6b637694337f7ff0",
+    "en/journal/limra-limestone-wall-panels-sunk-raised-relief.html": "c8b340a54516052f047789f89d55d7c3d703157f680cd88f6ad8483cd1c51aea",
+    "en/journal.html": "606fa014bd2388cf7638cfbbff74a049529b3fb55adb42fffb73ae8263f0e0c3",
+    "de/journal/limra-kalkstein-wandplatten-versenktes-erhabenes-relief.html": "c5dc9e712ce434ddd4a63f76318c317cd57c81d4d254c1bc9a893a3b802c7c51",
+    "de/journal.html": "60f16b6e3ef6c1d0deff45e603bc40b678adc18168062186344961dc24e75d1a",
+    "sitemap.xml": "98ffc7c10845aeec9c8df8426f007b5fef95a83228265e7f92e36591b6a13aab"
   }
 }
